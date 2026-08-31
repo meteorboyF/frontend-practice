@@ -1,0 +1,78 @@
+/*
+  REUSABLE BUTTON TEMPLATE
+
+  Add this to your HTML <head>:
+  <link rel="stylesheet" href="button-template.css">
+
+  Example button:
+  <button class="button">Button text</button>
+*/
+
+.button {
+  /* 1. Text */
+  color: white;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+
+  /* 2. Background */
+  background-color: blue;
+
+  /* 3. Size and spacing */
+  padding: 10px 16px;
+  margin: 0;
+
+  /* 4. Border and shape */
+  border: none;
+  border-radius: 4px;
+
+  /* 5. Mouse and animation */
+  cursor: pointer;
+  transition: background-color 0.15s, opacity 0.15s, transform 0.15s;
+}
+
+/* Mouse is over the button */
+.button:hover {
+  opacity: 0.8;
+}
+
+/* Button is being clicked */
+.button:active {
+  transform: scale(0.96);
+}
+
+/* Button is selected with the keyboard */
+.button:focus-visible {
+  outline: 3px solid orange;
+  outline-offset: 2px;
+}
+
+/* Button cannot be clicked */
+.button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/*
+  OPTIONAL EXAMPLES
+
+  <button class="button button--red">Red button</button>
+  <button class="button button--outline">Outline button</button>
+  <button class="button button--round">Round button</button>
+*/
+
+.button--red {
+  background-color: rgb(200, 0, 0);
+}
+
+.button--outline {
+  color: rgb(41, 118, 211);
+  background-color: white;
+  border: 1px solid rgb(41, 118, 211);
+}
+
+.button--round {
+  background-color: rgb(4, 115, 241);
+  border-radius: 999px;
+}

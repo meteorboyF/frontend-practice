@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="body.css">
+</head>
+
+<body>
+    <!-- 1. NAVIGATION: three direct children become the left, centre, and right grid columns. -->
+    <nav class="nav">
+        <!-- 1A. Left side: dashboard logo/title. -->
+        <div class="left-section">
+            <a class="logo" href="#">Dashboard</a>
+        </div>
+
+        <!-- 1B. Centre: this element has two classes. .middle-section positions it and .links arranges the links. -->
+        <div class="middle-section links">
+            <a class="on" href="#">Home</a>
+            <a href="#">Projects</a>
+            <a href="#">Tasks</a>
+            <a href="#">Reports</a>
+            <a href="#">Settings</a>
+        </div>
+
+        <!-- 1C. Right side: user text and circular initials are placed side by side with Flexbox. -->
+        <div class="right-section">
+            <div class="user-info">
+                <span>John Smith</span>
+                <small>Admin</small>
+            </div>
+            <!-- Reuses the same .profile-picture component used in the profile card below. -->
+            <div class="profile-picture">JS</div>
+        </div>
+    </nav>
+
+    <!-- 2. DASHBOARD: grey container holding the welcome text and all dashboard cards. -->
+    <main class="body">
+        <!-- 2A. Introductory heading and supporting text. -->
+        <div class="welcome">
+            <h1>Hi John</h1>
+            <p>Welcome to your dashboard!</p>
+        </div>
+
+        <!-- 3. TOP GRID: one row with John card, statistics column, and revenue card. -->
+        <div class="top">
+            <!-- 3A. This element combines .john layout styles with the reusable .card appearance. -->
+            <div class="john card">
+                <!-- Left side of the John card: initials, name, and role. -->
+                <div class="john-profile">
+                    <!-- The second class makes this copy of the profile badge larger. -->
+                    <div class="profile-picture">JS</div>
+                    <div class="john-details">
+                        <strong>John Smith</strong>
+                        <p>Web &amp; Graphic<br>designer</p>
+                    </div>
+                </div>
+
+                <!-- Right side of the John card: two progress components stacked in rows. -->
+                <div class="john-progress">
+                    <div class="progress-item">
+                        <p>PROJECT COMPLETION</p>
+                        <!-- --p is the filled percentage and --c is the fill colour. -->
+                        <div class="track" style="--p: 80%; --c: #536ffe"></div>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-item">
+                        <p>OVERALL RATING</p>
+                        <div class="track" style="--p: 70%; --c: #f93536"></div>
+                        <span>7/10</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3B. Middle column: a nested grid containing two rows. -->
+            <div class="stats">
+                <div class="stats1 card">
+                    <p>Tasks Completed</p>
+                    <strong>17</strong>
+                </div>
+                <div class="stats2 card">
+                    <p>Tasks In Progress</p>
+                    <strong>24</strong>
+                </div>
+            </div>
+
+            <!-- 3C. Right column: Flexbox pushes "Last Week" to the bottom. -->
+            <div class="revenue card">
+                <div>
+                    <p>Revenue</p>
+                    <strong>30,000/-</strong>
+                </div>
+                <p>Last Week</p>
+            </div>
+        </div>
+
+        <!-- 4. Heading between the top cards and project cards. -->
+        <h2 class="recent-heading">Recent Projects</h2>
+
+        <!-- 5. BOTTOM GRID: three equal project-card columns. -->
+        <div class="bottom">
+            <!-- Each project reuses .project-card, .card, .tag, and .track. -->
+            <div class="project-card card">
+                <h3>UIU Canteen</h3>
+                <!-- This extra class gives the tag its individual background colour. -->
+                <span class="tag design-tag">Design</span>
+                <p class="project-description">Update the website logo...</p>
+                <div class="track" style="--p: 90%; --c: #c1cdff"></div>
+                <span class="percentage">90%</span>
+            </div>
+
+            <!-- The same HTML component is reused with different text, progress, and colours. -->
+            <div class="project-card card">
+                <h3>Valorant Knockoff</h3>
+                <span class="tag plan-tag">Plan</span>
+                <p class="project-description">Plan better ranking system...</p>
+                <div class="track" style="--p: 50%; --c: #9efe1e"></div>
+                <span class="percentage">50%</span>
+            </div>
+
+            <div class="project-card card">
+                <h3>Prompt Engineering</h3>
+                <span class="tag development-tag">Development</span>
+                <p class="project-description">Communicate with the team...</p>
+                <div class="track" style="--p: 60%; --c: #febd57"></div>
+                <span class="percentage">60%</span>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

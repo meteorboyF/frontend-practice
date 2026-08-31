@@ -1,0 +1,251 @@
+/* RESET: makes width include padding and borders. */
+* {
+    box-sizing: border-box;
+    
+}
+
+/* Remove the browser's default margin and set the page font. */
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* PAGE GRID
+   190px makes a fixed sidebar; 1fr gives all remaining width to main. */
+.page {
+    display: grid;
+    grid-template-columns: 190px 1fr;
+    width: 1000px;
+    min-height: 650px;
+    margin: 0 auto;
+    padding: 10px;
+    background-color: #c8f2ef;
+}
+
+/* SIDEBAR GRID
+   auto fits the profile, 1fr fills the middle, and auto fits the bottom links. */
+.sidebar {
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    padding: 22px 20px;
+    color: white;
+    background-color: #0d3e86;
+}
+
+/* A one-cell grid lets place-items centre Rahim horizontally and vertically. */
+.profile {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto;
+    color: #0d3e86;
+    background-color: white;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* Stack the main menu items with equal gaps. */
+.menu {
+    display: grid;
+    align-content: start;
+    gap: 28px;
+    margin-top: 40px;
+}
+
+/* Stack Settings and Log out at the bottom of the sidebar. */
+.bottom-menu {
+    display: grid;
+    gap: 22px;
+}
+
+/* MAIN CONTENT: pale background behind all content cards. */
+.main {
+    padding: 20px;
+    background-color: #e9eff7;
+}
+
+/* Fake search field made with a div, border, and large border radius. */
+.search {
+    padding: 12px 18px;
+    color: #777777;
+    background-color: white;
+    border: 1px solid #777777;
+    border-radius: 25px;
+}
+
+/* Reused heading style for Categories and Files. */
+.section-title {
+    margin: 22px 0 12px;
+    color: #24416c;
+    font-weight: bold;
+}
+
+/* CATEGORY GRID: four equal columns. */
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+/* Shared size, spacing, text, and shape for every category card. */
+.category {
+    display: grid;
+    gap: 8px;
+    padding: 26px 15px;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+/* Select the last div inside each card: this is the smaller file count. */
+.category div:last-child,
+.file-card div:last-child {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+/* Individual category background colours from the question. */
+.pictures {
+    background-color: #6b63ff;
+}
+
+.documents {
+    background-color: #0db0d7;
+}
+
+.videos {
+    background-color: #ea6aa8;
+}
+
+.audio {
+    background-color: #2c74db;
+}
+
+/* FILE GRID: five equal columns. */
+.files {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+/* Shared appearance for Work, Personal, School, Archive, and Add. */
+.file-card {
+    display: grid;
+    align-content: center;
+    gap: 8px;
+    min-height: 90px;
+    padding: 14px;
+    color: #24416c;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgb(0 0 0 / 15%);
+    font-weight: bold;
+}
+
+/* Centre and enlarge the plus symbol in the final file card. */
+.add {
+    place-items: center;
+    color: #2c74db;
+    font-size: 26px;
+}
+
+/* LOWER GRID: storage column | slightly wider shared-folders column. */
+.lower-section {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 16px;
+    margin-top: 62px;
+}
+
+/* Reusable white-card design used by both lower boxes. */
+.box {
+    padding: 18px;
+    color: #24416c;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgb(0 0 0 / 15%);
+}
+
+/* Stack the storage card's content from top to bottom. */
+.storage {
+    display: grid;
+    align-content: start;
+    gap: 22px;
+}
+
+/* 1fr pushes the percentage into the auto-sized right column. */
+.storage-heading {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    font-weight: bold;
+}
+
+.storage-heading div:last-child {
+    color: #36aaba;
+    font-size: 12px;
+}
+
+/* Full grey progress track. overflow hides fill outside its round corners. */
+.track {
+    height: 8px;
+    overflow: hidden;
+    background-color: #dce3ee;
+    border-radius: 999px;
+}
+
+/* Inner blue bar fills 75% of its parent track. */
+.fill {
+    width: 75%;
+    height: 100%;
+    background-color: #2c74db;
+}
+
+/* Stack the shared-folder title, rows, and Add More box. */
+.shared {
+    display: grid;
+    gap: 10px;
+    font-weight: bold;
+}
+
+/* Each shared row has folder text on the left and type text on the right. */
+.shared-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 11px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* Individual shared-folder row colours from the question. */
+.keynote {
+    background-color: #c8f2ef;
+}
+
+.vacation {
+    background-color: #ddd8ff;
+}
+
+.report {
+    background-color: #f8d9dd;
+}
+
+/* Dashed outline distinguishes the Add More action from folder rows. */
+.add-more {
+    padding: 9px;
+    text-align: center;
+    border: 1px dashed #777777;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+/* Prevent the fixed desktop width from overflowing a narrower screen. */
+@media (max-width: 1050px) {
+    .page {
+        width: 100%;
+    }
+}

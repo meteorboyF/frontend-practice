@@ -1,0 +1,28 @@
+.header{
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    background-color: red;
+    justify-content: space-between;
+    
+
+}
+
+.left-section{
+    background-color: aqua;
+    width: 150px;
+    
+}
+
+.middle-section{
+    background-color: green;
+    flex:1;
+    margin-left:20px;
+    margin-right:20px;
+    
+}
+
+.right-section{
+    background-color: pink;
+    width: 200px;
+}

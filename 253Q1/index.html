@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- PAGE GRID: divides the page into the sidebar and main content columns. -->
+    <div class="page">
+        <!-- SIDEBAR: divided into profile, menu, and bottom-menu rows. -->
+        <div class="sidebar">
+            <!-- Circular user badge. -->
+            <div class="profile">Rahim</div>
+
+            <!-- Main sidebar links. -->
+            <div class="menu">
+                <div>My cloud</div>
+                <div>Shared files</div>
+                <div>Favorites</div>
+                <div>Upload files</div>
+            </div>
+
+            <!-- These links stay at the bottom because the middle sidebar row uses 1fr. -->
+            <div class="bottom-menu">
+                <div>Settings</div>
+                <div>Log out</div>
+            </div>
+        </div>
+
+        <!-- MAIN CONTENT: everything to the right of the sidebar. -->
+        <div class="main">
+            <!-- A styled div is used as the search box for this div-only exercise. -->
+            <div class="search">Search</div>
+
+            <!-- CATEGORY SECTION: title followed by a four-column grid. -->
+            <div class="section-title">Categories</div>
+            <div class="categories">
+                <!-- Each category has a name and file count. -->
+                <div class="category pictures">
+                    <div>Pictures</div>
+                    <div>480 files</div>
+                </div>
+                <div class="category documents">
+                    <div>Documents</div>
+                    <div>190 files</div>
+                </div>
+                <div class="category videos">
+                    <div>Videos</div>
+                    <div>90 files</div>
+                </div>
+                <div class="category audio">
+                    <div>Audio</div>
+                    <div>80 files</div>
+                </div>
+            </div>
+
+            <!-- FILE SECTION: title followed by a five-column grid. -->
+            <div class="section-title">Files</div>
+            <div class="files">
+                <!-- All normal file boxes share the file-card class. -->
+                <div class="file-card">
+                    <div>Work</div>
+                    <div>820 files</div>
+                </div>
+                <div class="file-card">
+                    <div>Personal</div>
+                    <div>115 files</div>
+                </div>
+                <div class="file-card">
+                    <div>School</div>
+                    <div>65 files</div>
+                </div>
+                <div class="file-card">
+                    <div>Archive</div>
+                    <div>21 files</div>
+                </div>
+                <!-- Two classes: file-card gives the card shape and add centres the plus. -->
+                <div class="file-card add">+</div>
+            </div>
+
+            <!-- LOWER GRID: storage on the left and shared folders on the right. -->
+            <div class="lower-section">
+                <!-- box is the shared card design; storage controls this card's layout. -->
+                <div class="storage box">
+                    <!-- Two-column row: title on the left and percentage on the right. -->
+                    <div class="storage-heading">
+                        <div>Your storage</div>
+                        <div>25% left</div>
+                    </div>
+                    <div>75 GB of 100 GB are used</div>
+                    <!-- The outer div is the grey track; the inner div is the blue fill. -->
+                    <div class="track">
+                        <div class="fill"></div>
+                    </div>
+                </div>
+
+                <!-- Shared folders reuse box styling and stack their rows vertically. -->
+                <div class="shared box">
+                    <div>Your shared folders</div>
+                    <!-- shared-row creates two columns; the second class supplies its colour. -->
+                    <div class="shared-row keynote">
+                        <div>Keynote files</div>
+                        <div>Team</div>
+                    </div>
+                    <div class="shared-row vacation">
+                        <div>Vacation photos</div>
+                        <div>Files</div>
+                    </div>
+                    <div class="shared-row report">
+                        <div>Project report</div>
+                        <div>Docs</div>
+                    </div>
+                    <div class="add-more">+ Add more</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
